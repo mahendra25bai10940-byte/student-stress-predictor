@@ -119,9 +119,9 @@ new_student = {
 
 ## 👤 Author
 
-- **Name:** [Your Name]
+- **Name:** [mahendra]
 - **Course:** Fundamentals of AI and ML
-- **Institution:** [Your College Name]
+- **Institution:** [vellore institute of technology]
 
 ---
 
